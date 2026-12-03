@@ -1,0 +1,15 @@
+/* Minor Music Business V5: tema oscuro */
+#mb-theme-toggle{position:fixed;right:16px;bottom:16px;z-index:1000;display:flex;align-items:center;gap:7px;border:1px solid #b4ccd4;border-radius:999px;background:#003950;color:#fff;padding:10px 15px;font:600 14px system-ui;box-shadow:0 3px 15px #0003;cursor:pointer}
+#mb-theme-toggle:focus-visible{outline:3px solid #ffb600;outline-offset:3px}
+html[data-mb-theme=dark]{color-scheme:dark;background:#090d10}
+html[data-mb-theme=dark] body{background:#090d10;color:#e7eef2}
+html[data-mb-theme=dark] body>main>section,html[data-mb-theme=dark] #mb-simulator .panel,html[data-mb-theme=dark] .route-stage,html[data-mb-theme=dark] .route-course{background:#121a20;color:#e7eef2;border-color:#35464e}
+html[data-mb-theme=dark] nav,html[data-mb-theme=dark] footer,html[data-mb-theme=dark] .route-head,html[data-mb-theme=dark] #mb-simulator header{background:#132c39;color:#fff}
+html[data-mb-theme=dark] h1,html[data-mb-theme=dark] h2,html[data-mb-theme=dark] h3,html[data-mb-theme=dark] h4,html[data-mb-theme=dark] .mb-cal,html[data-mb-theme=dark] #mb-simulator{color:#e7eef2}
+html[data-mb-theme=dark] #mb-simulator,html[data-mb-theme=dark] #mb-simulator .group,html[data-mb-theme=dark] #mb-simulator .stat,html[data-mb-theme=dark] .registration,html[data-mb-theme=dark] .route-note,html[data-mb-theme=dark] .route-includes,html[data-mb-theme=dark] .mb-cal .note,html[data-mb-theme=dark] #mb-simulator .notice,html[data-mb-theme=dark] .draft{background:#1e2c35;color:#e7eef2;border-color:#526d7a}
+html[data-mb-theme=dark] .route-course p,html[data-mb-theme=dark] .route-course small,html[data-mb-theme=dark] #mb-simulator .muted,html[data-mb-theme=dark] #mb-simulator .check small{color:#bfd0d7}
+html[data-mb-theme=dark] a:not(.cta):not(nav a),html[data-mb-theme=dark] #mb-simulator a{color:#8edbe8}
+html[data-mb-theme=dark] select,html[data-mb-theme=dark] input:not([type=checkbox]),html[data-mb-theme=dark] textarea,html[data-mb-theme=dark] #mb-simulator select,html[data-mb-theme=dark] #mb-simulator button.secondary{background:#15232b;color:#e7eef2;border-color:#526d7a}
+html[data-mb-theme=dark] details,html[data-mb-theme=dark] td,html[data-mb-theme=dark] th,html[data-mb-theme=dark] #mb-simulator .check{border-color:#35464e}
+html[data-mb-theme=dark] #mb-theme-toggle{background:#e6edf2;color:#132c39}
+@media print{#mb-theme-toggle{display:none!important}html[data-mb-theme=dark] body,html[data-mb-theme=dark] body>main>section{background:white!important;color:black!important}}
